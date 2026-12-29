@@ -1,0 +1,1661 @@
+{
+ "revision": "15fa25a9a2da99c9065e8844630667be36c3d11b",
+ "images": [
+  {
+   "case": "14-10147",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-10147-40-011.png",
+   "sha": "943a149b2a1cf2c8dec2a07fd33efba08859ff74"
+  },
+  {
+   "case": "14-10147",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-10147-40-002.png",
+   "sha": "0dcc922143c835900131a27783607b564acd6d95"
+  },
+  {
+   "case": "14-10147",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-10147-40-001.png",
+   "sha": "f8f2d6492dd0467fb9e99a55fa225381c04fd403"
+  },
+  {
+   "case": "14-10147",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-10147-40-012.png",
+   "sha": "f4b08c20247880c9464ec640ea802e07be0daffc"
+  },
+  {
+   "case": "14-10926",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-10926-40-005.png",
+   "sha": "c1d75fa336298d399709071971a4619677bdacb1"
+  },
+  {
+   "case": "14-10926",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-10926-40-004.png",
+   "sha": "199019d14807ea6440cc2241bdf2e7c83d03f805"
+  },
+  {
+   "case": "14-10926",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-10926-40-010.png",
+   "sha": "b3c07498077a5e19238709e21c5a8485c216618f"
+  },
+  {
+   "case": "14-10926",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-10926-40-003.png",
+   "sha": "3f6650fb716e5568102fcf42c017a52740c44cc7"
+  },
+  {
+   "case": "14-11031",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11031-40-012.png",
+   "sha": "63cc9cfcae1dbd89c5cde0863e1931a043675d2e"
+  },
+  {
+   "case": "14-11031",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11031-40-002.png",
+   "sha": "c3c8c138138f0d4385e271311a2db244e16edde6"
+  },
+  {
+   "case": "14-11031",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11031-40-011.png",
+   "sha": "a36a4b8eb09dd909aa066d9f5fedab22db7f921b"
+  },
+  {
+   "case": "14-11031",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11031-40-009.png",
+   "sha": "9a94bf40ff1cda00577d715745b04aa08e663e08"
+  },
+  {
+   "case": "14-11520",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11520-40-003.png",
+   "sha": "669fcd7843d1d812a8f6237d2937bdca73557ca4"
+  },
+  {
+   "case": "14-11520",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11520-40-019.png",
+   "sha": "3778fdcdeb61838faaaa90270caa82062095b640"
+  },
+  {
+   "case": "14-11520",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11520-40-014.png",
+   "sha": "a531710a778426e7c61512d3f7813ccf030f463b"
+  },
+  {
+   "case": "14-11520",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11520-40-002.png",
+   "sha": "1e2831733173f006214619033060eb055ebb9f7d"
+  },
+  {
+   "case": "14-11951",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11951-40-001.png",
+   "sha": "46f955e6a0c2be4a944441649eda7cc5ba2d5b3a"
+  },
+  {
+   "case": "14-11951",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11951-40-003.png",
+   "sha": "50cfc28f619dbd19ef2c37c635a30be372551f41"
+  },
+  {
+   "case": "14-11951",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11951-40-007.png",
+   "sha": "d208104fada821e837efb4eb7d299628393b0492"
+  },
+  {
+   "case": "14-11951",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-11951-40-008.png",
+   "sha": "4d41ef73c35a342d559f9fce22029a47ae84247c"
+  },
+  {
+   "case": "14-12204",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-12204-40-017.png",
+   "sha": "49c3e95d3382356484b1a1a8992c9a3e490774bd"
+  },
+  {
+   "case": "14-12204",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-12204-40-001.png",
+   "sha": "ccbccd78d49e77b805d02d611d7504d216b27e52"
+  },
+  {
+   "case": "14-12204",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-12204-40-018.png",
+   "sha": "4f601a45f367d136b0058fe75bc1c39654f5b81b"
+  },
+  {
+   "case": "14-12204",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-12204-40-007.png",
+   "sha": "65fcddab19cff2cdd509e6fd2c3ed5d189db569c"
+  },
+  {
+   "case": "14-12312",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-12312-40-027.png",
+   "sha": "b7a2c8cc3c1b1e0310ae1a54e162fd9f7e5d2b88"
+  },
+  {
+   "case": "14-12312",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-12312-40-015.png",
+   "sha": "e4bc3a804416c85c656a0ed91c01a888a0e9a963"
+  },
+  {
+   "case": "14-12312",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-12312-40-029.png",
+   "sha": "43756a14c43d6331bc57ac119f7c6435d8c2d001"
+  },
+  {
+   "case": "14-12312",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-12312-40-018.png",
+   "sha": "380a5998025fc5a186c1a18e56503995d2bad0cf"
+  },
+  {
+   "case": "14-12465",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-12465-40-001.png",
+   "sha": "4ef863e434f0968c805abcec6c804b5969556dc3"
+  },
+  {
+   "case": "14-12465",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-12465-40-006.png",
+   "sha": "3956e5f8f9058fadb1b662b51979d22b253dc6aa"
+  },
+  {
+   "case": "14-12465",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-12465-40-014.png",
+   "sha": "46235852f46448f55fca09a938a1e82a998d6a2e"
+  },
+  {
+   "case": "14-12465",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-12465-40-011.png",
+   "sha": "f9f6770a14566ac6906858da694dbd63850b0837"
+  },
+  {
+   "case": "14-12773",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-12773-40-009.png",
+   "sha": "bed7309ba4cc011471c3bf4622d4500968d106c4"
+  },
+  {
+   "case": "14-12773",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-12773-40-005.png",
+   "sha": "8479fd26183966e937f796f129da970faeed7184"
+  },
+  {
+   "case": "14-12773",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-12773-40-007.png",
+   "sha": "5097920ed3bd69fb2facb1616193bb2ad32987f1"
+  },
+  {
+   "case": "14-12773",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-12773-40-025.png",
+   "sha": "cf7eaa17b6f9dda29b8719fa83ffc9c39b02a7a1"
+  },
+  {
+   "case": "14-13200",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-13200-40-006.png",
+   "sha": "9e88138126ac31cda3141f634c57cb1ff650e7b7"
+  },
+  {
+   "case": "14-13200",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-13200-40-002.png",
+   "sha": "9158cb4137909bf59ba5a7eb8b1a3652a4acbf4d"
+  },
+  {
+   "case": "14-13200",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-13200-40-014.png",
+   "sha": "30fed3557b1276c94507a771dba7d311fc505306"
+  },
+  {
+   "case": "14-13200",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-13200-40-007.png",
+   "sha": "01236a7f1425d63db7526fdc764f441f600e5cfb"
+  },
+  {
+   "case": "14-13412",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-13412-40-013.png",
+   "sha": "b06e71e34f05537e5ee22484dc85d0dee515dc65"
+  },
+  {
+   "case": "14-13412",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-13412-40-014.png",
+   "sha": "468a7052355636e61f248d4f37e555751e1ce136"
+  },
+  {
+   "case": "14-13412",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-13412-40-002.png",
+   "sha": "0da601aa8cb065cb937b71c6d73c05a9903dcbf3"
+  },
+  {
+   "case": "14-13413",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-13413-40-026.png",
+   "sha": "e4a7f1ead6bdef438d6ec39057a63b5c5cc6f99a"
+  },
+  {
+   "case": "14-13413",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-13413-40-002.png",
+   "sha": "3cc9a3a996d5decaad7b003a665e6c751acb6723"
+  },
+  {
+   "case": "14-13413",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-13413-40-024.png",
+   "sha": "3f8e47e6bfa018790b0d913a8a29e02c51b2dbf5"
+  },
+  {
+   "case": "14-13413",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-13413-40-015.png",
+   "sha": "f0ff97c123bd5ba8988d237eb2dd6be59d79d48e"
+  },
+  {
+   "case": "14-13418",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-13418DE-40-009.png",
+   "sha": "b4a4edfe61fda22c2c2dfe6a451d230ed5442d5d"
+  },
+  {
+   "case": "14-13418",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-13418DE-40-002.png",
+   "sha": "0fba3cf56372438b45d38404c7616cbe79c06670"
+  },
+  {
+   "case": "14-13418",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-13418DE-40-007.png",
+   "sha": "2df357dcd607a7eaa643c4dc2bb77f0a9ecb4a57"
+  },
+  {
+   "case": "14-13418",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-13418DE-40-014.png",
+   "sha": "ef6c7de886b2f229a48d9de7bf7baaf5fad342d7"
+  },
+  {
+   "case": "14-13993",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-13993-40-036.png",
+   "sha": "4b4b4c332ce24d5ac9eefdedf49565148e6648d9"
+  },
+  {
+   "case": "14-13993",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-13993-40-019.png",
+   "sha": "db10e2d47f6c88cee648b6e325d0cccd9e1d96fe"
+  },
+  {
+   "case": "14-13993",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-13993-40-024.png",
+   "sha": "b07560cc99c138964c02d690430fbb1689a717d9"
+  },
+  {
+   "case": "14-13993",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-13993-40-037.png",
+   "sha": "740ffc37614a230d404cace4d0bc39f0840c78e1"
+  },
+  {
+   "case": "14-14015",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14015-40-007.png",
+   "sha": "be3aaf5913ba8cab86b5385c71ceab3363d6a840"
+  },
+  {
+   "case": "14-14015",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14015-40-003.png",
+   "sha": "4b19db8538847e6f49c2f4b3cc9a37ccfcd6d419"
+  },
+  {
+   "case": "14-14015",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14015-40-002.png",
+   "sha": "17f24fcce097c989db256292228604e8b3638c77"
+  },
+  {
+   "case": "14-14015",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14015-40-011.png",
+   "sha": "bd81fea8dc596b8ae9a52851399d651a272858c4"
+  },
+  {
+   "case": "14-14134",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-14134-40-030.png",
+   "sha": "539051e4c2fdabb597f40e530bb55a4c398cd750"
+  },
+  {
+   "case": "14-14134",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-14134E-40-002.png",
+   "sha": "0450f1016ea174b5f879ecb58c8b166c0df9ecac"
+  },
+  {
+   "case": "14-14134",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-14134-40-011.png",
+   "sha": "12f84c593aa83f86d1b793005b1f9cbeab7d506a"
+  },
+  {
+   "case": "14-14134",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-14134-40-013.png",
+   "sha": "1ebfccff03f2a2c716e13afd8c6f995408589fb7"
+  },
+  {
+   "case": "14-14926",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14926-40-013.png",
+   "sha": "238a1bd5ab16c3a24cee121667a151c2c4da53f7"
+  },
+  {
+   "case": "14-14926",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14926-40-009.png",
+   "sha": "c0df188f4852df9bf751b1f63bf86fc0c65471c3"
+  },
+  {
+   "case": "14-14926",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14926-40-015.png",
+   "sha": "51dee1a661e2bb4fc90f4fb52ce9315a42e67a08"
+  },
+  {
+   "case": "14-14926",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14926-40-012.png",
+   "sha": "cab404eccd08e73759b735e4863ede3d08a9fd93"
+  },
+  {
+   "case": "14-14946",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14946-40-006.png",
+   "sha": "d24887fbccd7055e16e5f81b33994c3b77c2f5fc"
+  },
+  {
+   "case": "14-14946",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14946-40-012.png",
+   "sha": "b8b64604627a91076840e01294c949a54cf71499"
+  },
+  {
+   "case": "14-14946",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14946-40-007.png",
+   "sha": "3ced80a604877aab5ad366d1a2c960b8fd9c71c8"
+  },
+  {
+   "case": "14-14946",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-14946-40-022.png",
+   "sha": "b3b683fe93f1f3536f0eebb084130a85a2fa4985"
+  },
+  {
+   "case": "14-15275",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-15275-40-005.png",
+   "sha": "8fa0f33cb04b942c0a0bb14b4c48ff3d6948150f"
+  },
+  {
+   "case": "14-15275",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-15275-40-011.png",
+   "sha": "5d9153af1e2085b93ef2d55342925aefed1677d5"
+  },
+  {
+   "case": "14-15275",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-15275-40-002.png",
+   "sha": "29dbd0775b232166fe80c63eddeb0f9b6cb90310"
+  },
+  {
+   "case": "14-15275",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-15275-40-003.png",
+   "sha": "4b68a03553b8fce7933d2b0069c709a0a89e04c9"
+  },
+  {
+   "case": "14-15570",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-15570C-40-018.png",
+   "sha": "adf0eb69b0aa20f0cfb62fa032db5a05e2b373c6"
+  },
+  {
+   "case": "14-15570",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-15570-40-032.png",
+   "sha": "b2dee3e14c1c44073a6bbbc42903a8e5fdc076e8"
+  },
+  {
+   "case": "14-15570",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-15570-40-021.png",
+   "sha": "b253686dccf11cde8d0e8051720b85183ded964f"
+  },
+  {
+   "case": "14-15570",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-15570C-40-009.png",
+   "sha": "1ce26a954fa9a9d34fc1bfada6e097fa3b9b651d"
+  },
+  {
+   "case": "14-15572",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15572-40-013.png",
+   "sha": "12bf2caa3ede19fd48551a524c36767fc6aa6c72"
+  },
+  {
+   "case": "14-15572",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15572-40-009.png",
+   "sha": "fee75e0483c238c2acc2a224210d4baf6a344f7b"
+  },
+  {
+   "case": "14-15572",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15572-40-021.png",
+   "sha": "6c67f638f747c0b47a547de48a43eef5cbf54192"
+  },
+  {
+   "case": "14-15572",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15572-40-023.png",
+   "sha": "b78655882afdb21c14a0cd6267294fcecc075d03"
+  },
+  {
+   "case": "14-15687",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-15687B-40-008.png",
+   "sha": "805a9e962b046ae07254951197384a8c50c291de"
+  },
+  {
+   "case": "14-15687",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-15687B-40-011.png",
+   "sha": "955db01b29e865d230f4419bd524646947e82865"
+  },
+  {
+   "case": "14-15687",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-15687B-40-014.png",
+   "sha": "04a3bed325b75344dd8b47a84ecb19683f0eb341"
+  },
+  {
+   "case": "14-15687",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-15687B-40-013.png",
+   "sha": "1348d2c7545b08f5e339158550499fb625a97786"
+  },
+  {
+   "case": "14-15696",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15696-40-002.png",
+   "sha": "1833845dd979516037ea0a834abef024832cda86"
+  },
+  {
+   "case": "14-15696",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15696-40-008.png",
+   "sha": "5c8ad43c43e656f87b78de3f485fbce761febb53"
+  },
+  {
+   "case": "14-15696",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15696-40-011.png",
+   "sha": "a24dd975a793a13844413fc528647d483cae23ec"
+  },
+  {
+   "case": "14-15696",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15696-40-013.png",
+   "sha": "5600437bf2b4a5fcdb6ca6d01bd4459f7867de8b"
+  },
+  {
+   "case": "14-15704",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-15704-40-009.png",
+   "sha": "a5cd9e189e139ba20e8bf928348e6b12e4ff1f5e"
+  },
+  {
+   "case": "14-15704",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-15704-40-003.png",
+   "sha": "7741d9641134e9cad21864db1522c66a9883cd02"
+  },
+  {
+   "case": "14-15704",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-15704-40-007.png",
+   "sha": "c5fcd2896fedc96ae3883569be837eab884af41f"
+  },
+  {
+   "case": "14-15704",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-15704-40-030.png",
+   "sha": "ba55e3dbcb88e3014f08759a55b468a56658ad01"
+  },
+  {
+   "case": "14-15792",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15792-40-010.png",
+   "sha": "02d992f1d15a75f4e38fa37297fe6e1075a91ee8"
+  },
+  {
+   "case": "14-15792",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15792-40-012.png",
+   "sha": "8ab00f6744b5218d7bc84753a4e0c6128770ad5b"
+  },
+  {
+   "case": "14-15792",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15792-40-006.png",
+   "sha": "dcb809c8f7d28867a9036f3520bbe47a45d47a5b"
+  },
+  {
+   "case": "14-15792",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-15792-40-004.png",
+   "sha": "1b46f571cc1c3dd7954a02c213e6c70e5617a2ed"
+  },
+  {
+   "case": "14-16184",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-16184CD-40-025.png",
+   "sha": "e74a83dc59b12af2114b01899e797157e1581afb"
+  },
+  {
+   "case": "14-16184",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-16184CD-40-012.png",
+   "sha": "392b72538aae0e733aa0280a071ad8a429cff2a1"
+  },
+  {
+   "case": "14-16184",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-16184CD-40-020.png",
+   "sha": "8c7c105580c7f9bf79500ad6a36cedb8da3de48a"
+  },
+  {
+   "case": "14-16184",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-16184-40-019.png",
+   "sha": "c8dee89c475374e08fe07ff598e0c59cf7d5c942"
+  },
+  {
+   "case": "14-16188",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16188-40-009.png",
+   "sha": "21ae412874a8e52d5eb61c70e9a31623791cfdcc"
+  },
+  {
+   "case": "14-16188",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16188-40-005.png",
+   "sha": "a0ba72d1a0ac4248e79928730976e71c2895a9bc"
+  },
+  {
+   "case": "14-16188",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16188-40-008.png",
+   "sha": "362e3586b79987b50f1831161fb231bd026d5d0c"
+  },
+  {
+   "case": "14-16188",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16188-40-024.png",
+   "sha": "e932f1cedf87b52e8bb0aa943f5afb19255edb67"
+  },
+  {
+   "case": "14-16196",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-16196-40-018.png",
+   "sha": "9722b52f950357fd13975cfed7dd0e857e53c0a1"
+  },
+  {
+   "case": "14-16196",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-16196-40-009.png",
+   "sha": "c2333f0fdfe6d4a7369e26f5c952c8cc5199cff6"
+  },
+  {
+   "case": "14-16196",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-16196-40-019.png",
+   "sha": "68e3d7b8a7fb093c25cfd4d6f1691fd418c04d78"
+  },
+  {
+   "case": "14-16196",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_LC-14-16196-40-014.png",
+   "sha": "85e7aea42fde5d36b9f28642bc95a0f1fdf03839"
+  },
+  {
+   "case": "14-16336",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16336-40-010.png",
+   "sha": "0d17a1213d7236294a8c0af4d5a3035b0d9622e6"
+  },
+  {
+   "case": "14-16336",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16336-40-007.png",
+   "sha": "c12e8e5416bde5c293ae0ded42abf130114a1ed1"
+  },
+  {
+   "case": "14-16336",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16336-40-006.png",
+   "sha": "6465a79d9703824d474d41f48765aa295abe4725"
+  },
+  {
+   "case": "14-16336",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16336-40-004.png",
+   "sha": "9eea6c91089c36477fbdee1a773b4458805bc7e7"
+  },
+  {
+   "case": "14-16448",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16448-40-003.png",
+   "sha": "605eae5552272295477ce65484fb4b1e10d2bb67"
+  },
+  {
+   "case": "14-16448",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16448-40-009.png",
+   "sha": "d268b756d605fd8939a7ae3cc2e710b59172686e"
+  },
+  {
+   "case": "14-16448",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16448-40-008.png",
+   "sha": "1f8f828cb6a6ed1989aeab506378098f23a60cd2"
+  },
+  {
+   "case": "14-16448",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16448-40-002.png",
+   "sha": "863f4cd580ff676c31665d548fbe585d62698faa"
+  },
+  {
+   "case": "14-16456",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-16456-40-004.png",
+   "sha": "80e606bf3215ec6196e4ae85ccf1926bbfb70a95"
+  },
+  {
+   "case": "14-16456",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-16456-40-008.png",
+   "sha": "c1e38aadd1cd1b21ce15181ac5e67379c80c75f2"
+  },
+  {
+   "case": "14-16456",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-16456-40-010.png",
+   "sha": "c07640ba179dd2da134d15a007ab2fc42e29332e"
+  },
+  {
+   "case": "14-16456",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-16456-40-075.png",
+   "sha": "f02cba3cdda3f5c3d2d98df0fd0eb28995b5907e"
+  },
+  {
+   "case": "14-16601",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16601-40-003.png",
+   "sha": "7735eb0f4f80982df46e8e60c5725abcce6fd0f4"
+  },
+  {
+   "case": "14-16601",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16601-40-011.png",
+   "sha": "361721af5be3f3996b4bcef87f6f97c1936572f9"
+  },
+  {
+   "case": "14-16601",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16601-40-007.png",
+   "sha": "bdcb874b00b3d1ccd196d059128284848640f2fc"
+  },
+  {
+   "case": "14-16601",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16601-40-002.png",
+   "sha": "d2bfad35cfd6d5532c322e82d3361f36de281424"
+  },
+  {
+   "case": "14-16716",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16716-40-025.png",
+   "sha": "8b47ecb6fe4b403634146b0eab0d6fb94696fbeb"
+  },
+  {
+   "case": "14-16716",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16716-40-030.png",
+   "sha": "7f27dae025eca6b73a8e60b2ea8e136326b51aa3"
+  },
+  {
+   "case": "14-16716",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16716-40-034.png",
+   "sha": "bd1065c25ff0113a3ef01cbdc6d544e0cac68fdc"
+  },
+  {
+   "case": "14-16716",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16716-40-017.png",
+   "sha": "f535b65c35af56b8c88b2868028d794d73f7eb69"
+  },
+  {
+   "case": "14-16875",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16875-40-009.png",
+   "sha": "4858825383710744b46cfdd3f069f58af541078d"
+  },
+  {
+   "case": "14-16875",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16875-40-001.png",
+   "sha": "6ed273bbca275c8e487967bcea3154db86222995"
+  },
+  {
+   "case": "14-16875",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16875-40-011.png",
+   "sha": "e735c064d34eaf0c26b9cb4524d2ddf550b6f917"
+  },
+  {
+   "case": "14-16875",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-16875-40-002.png",
+   "sha": "a61ae68db56b2c860010828fe35d7f4f4430cd90"
+  },
+  {
+   "case": "14-17614",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17614-40-035.png",
+   "sha": "e61130ce12bc3cf87992e73fa7e0cc90498474c4"
+  },
+  {
+   "case": "14-17614",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17614-40-018.png",
+   "sha": "8d309ca0e94e3c144095e9156efb0766c7175d1e"
+  },
+  {
+   "case": "14-17614",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17614-40-022.png",
+   "sha": "de23d14e2136448bc167903268cfc4ac07676fab"
+  },
+  {
+   "case": "14-17614",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17614-40-008.png",
+   "sha": "9f3d33d2704ef060bfd1024574f1c9bcd9fe2b8d"
+  },
+  {
+   "case": "14-17901",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17901-40-010.png",
+   "sha": "30d33c46d1285706ad528ac5d1d0486e2843c90c"
+  },
+  {
+   "case": "14-17901",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17901-40-014.png",
+   "sha": "b950e27b958ccce19f206894d7a5b77d6f33304f"
+  },
+  {
+   "case": "14-17901",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17901-40-006.png",
+   "sha": "89cc648c50a85212d8319d6851ae4784063ecf81"
+  },
+  {
+   "case": "14-17901",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17901-40-015.png",
+   "sha": "f5b99a36aa07a5cad746fd9a73b7e7def95203e8"
+  },
+  {
+   "case": "14-17915",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17915-40-001.png",
+   "sha": "6bcb0fec29c99c1a1993cc94b1b8b0455e251b9e"
+  },
+  {
+   "case": "14-17915",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17915-40-024.png",
+   "sha": "c066fb473fdf7f12ef31c2767aa53b96d7581e83"
+  },
+  {
+   "case": "14-17915",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17915-40-009.png",
+   "sha": "4b55b759eda490e20fccd09ee73962c63931bbbf"
+  },
+  {
+   "case": "14-17915",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-17915-40-017.png",
+   "sha": "9ae2c1b5b5623557a1a99297e4a38f79be2fc95f"
+  },
+  {
+   "case": "14-18650",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-18650-40-025.png",
+   "sha": "c51c33a0d796157088a6e02325c6910e3ceb988a"
+  },
+  {
+   "case": "14-18650",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-18650-40-006.png",
+   "sha": "96cb5988240ab028af6f162ce1bbee30744eddba"
+  },
+  {
+   "case": "14-18650",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-18650-40-017.png",
+   "sha": "8b3af4a9f66cad1c749cab6f5e46ae318535ccc4"
+  },
+  {
+   "case": "14-18650",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-18650-40-004.png",
+   "sha": "e6047bd00d07c1943764230782fa2672ab0d0df0"
+  },
+  {
+   "case": "14-18842",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-18842D-40-013.png",
+   "sha": "d4fcf1ba524b29f4e02dcaa3363493c078dfdbab"
+  },
+  {
+   "case": "14-18842",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-18842D-40-006.png",
+   "sha": "29970eb3ed29b5da3fdbf89777d228ab97388cf0"
+  },
+  {
+   "case": "14-18842",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-18842-40-010.png",
+   "sha": "6535807c11551c5977087650a2b31c221f932d2b"
+  },
+  {
+   "case": "14-18842",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-18842D-40-012.png",
+   "sha": "064984bcfaf4a3932415ed3e9e6b664f7cd1e9f4"
+  },
+  {
+   "case": "14-19440",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-19440-40-033.png",
+   "sha": "9ad5baad8d4c9bdb1b73908e1432ab292478895b"
+  },
+  {
+   "case": "14-19440",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-19440-40-013.png",
+   "sha": "2fa6629103e5a99db2da98fb3bc07578892a8e8e"
+  },
+  {
+   "case": "14-19440",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-19440-40-010.png",
+   "sha": "e823cc568e35c884285d0893c8313cef3d015d20"
+  },
+  {
+   "case": "14-19440",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-19440-40-024.png",
+   "sha": "ca79700a0fce9f4dc93862762dfab20f3fc6f0ba"
+  },
+  {
+   "case": "14-19854",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-19854C-40-006.png",
+   "sha": "2b8416754c3888a99e2a98dd851b8405cbefc5a7"
+  },
+  {
+   "case": "14-19854",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-19854C-40-009.png",
+   "sha": "b7e35b80c2b9d30d1ef08172349ad94796508725"
+  },
+  {
+   "case": "14-19854",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-19854C-40-013.png",
+   "sha": "5c22c52dd6c4d4ec2fcd909a71a4e70fb97aa106"
+  },
+  {
+   "case": "14-19854",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-19854C-40-015.png",
+   "sha": "53f6222b184d495dd6fcbfa93cd5b683d2f72872"
+  },
+  {
+   "case": "14-19979",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-19979-40-001.png",
+   "sha": "f783b5e928fd2df163dea0851845a5e0b4898713"
+  },
+  {
+   "case": "14-19979",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-19979C-40-013.png",
+   "sha": "e456798d5800146382f8b1fc227b7afcabb008c5"
+  },
+  {
+   "case": "14-19979",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-19979-40-021.png",
+   "sha": "e82cb19a0acbf5876d1bf8af4761687861dedfb5"
+  },
+  {
+   "case": "14-19979",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_MC-14-19979C-40-006.png",
+   "sha": "1a74371f33c038687b2b9757998271bf6862f1c8"
+  },
+  {
+   "case": "14-20629",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-20629-40-002.png",
+   "sha": "156f01e788310e5f39ed6ea72367e71968623485"
+  },
+  {
+   "case": "14-20629",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-20629-40-008.png",
+   "sha": "cb687af3ba879e47ea5ac2b56e82a931d2132852"
+  },
+  {
+   "case": "14-20629",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-20629-40-024.png",
+   "sha": "2309c272b3b47edc052280d8d272cf992a419159"
+  },
+  {
+   "case": "14-20629",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-20629-40-020.png",
+   "sha": "3921a2796f7de43b2f72633cc9a5c66dc64c1d89"
+  },
+  {
+   "case": "14-20636",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-20636-40-008.png",
+   "sha": "650dcb8982559095110dbbc9ae159a9cc14e977e"
+  },
+  {
+   "case": "14-20636",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-20636-40-002.png",
+   "sha": "cab2291fd2aa268cfd114cf660bac7a265b05db1"
+  },
+  {
+   "case": "14-20636",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-20636-40-019.png",
+   "sha": "44eba9aaf7873936fa17b6fdc5e5e2f214ed1a64"
+  },
+  {
+   "case": "14-20636",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-20636-40-003.png",
+   "sha": "3511121235abd83c31e6b132487423a4c55da9ab"
+  },
+  {
+   "case": "14-21978",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-21978AB-40-003.png",
+   "sha": "fa67b8c8d9311e7d2450f8045f9525b898b9c3f3"
+  },
+  {
+   "case": "14-21978",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-21978AB-40-012.png",
+   "sha": "ba4c5f4e07d8b9d575621503b1dc6e6fa2361621"
+  },
+  {
+   "case": "14-21978",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-21978AB-40-008.png",
+   "sha": "605008bc74af7241e669ff64d32836c587a399a9"
+  },
+  {
+   "case": "14-21978",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-21978AB-40-002.png",
+   "sha": "92a7fb9c6a594d6f65561277ce93c450f994afa7"
+  },
+  {
+   "case": "14-21998",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-21998AB-40-058.png",
+   "sha": "95e6c0b8699abc5e169de4281c1831b97ec77957"
+  },
+  {
+   "case": "14-21998",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-21998AB-40-030.png",
+   "sha": "053742405d2308203e166de79b865ac916ecca9b"
+  },
+  {
+   "case": "14-21998",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-21998AB-40-001.png",
+   "sha": "dfa3336ed66a337505ae45938e20b75b70405b45"
+  },
+  {
+   "case": "14-21998",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-21998AB-40-031.png",
+   "sha": "656de758db5f36e8354c7cb2da67ddb213d5e62d"
+  },
+  {
+   "case": "14-22549",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_A-14-22549AB-40-017.png",
+   "sha": "ff2bf91968a6b29fa667a8c248a2e534654243f9"
+  },
+  {
+   "case": "14-22549",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_A-14-22549G-40-021.png",
+   "sha": "8e77e4b4fa3683ee17715e6b3c8b0c0da0fdae8d"
+  },
+  {
+   "case": "14-22549",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_A-14-22549CD-40-032.png",
+   "sha": "586e692ef46f9ecaa64e7603a365c553fd258d50"
+  },
+  {
+   "case": "14-22549",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_A-14-22549G-40-007.png",
+   "sha": "b065372332a08ed09e8c31245530d84427201fe5"
+  },
+  {
+   "case": "14-22704",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-22704-40-011.png",
+   "sha": "9377bd82fb3ba3ec7b631da560966ee97361d1f1"
+  },
+  {
+   "case": "14-22704",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-22704-40-017.png",
+   "sha": "93ff5e899b3e78c8868e478f1bb99eea58865d2b"
+  },
+  {
+   "case": "14-22704",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-22704-40-034.png",
+   "sha": "e4467b19c7eff055cc758ec10351a147cf537d4a"
+  },
+  {
+   "case": "14-22704",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-22704-40-028.png",
+   "sha": "6d118bb28a60f5ac1aad7988b2c12d36c01d682f"
+  },
+  {
+   "case": "14-23060",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-23060AB-40-014.png",
+   "sha": "0cd4c467f0c466b10e8190c689661b82c8d08774"
+  },
+  {
+   "case": "14-23060",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-23060CD-40-012.png",
+   "sha": "a8a35dd4683c149591d0964d7a1b9bc1b71849bd"
+  },
+  {
+   "case": "14-23060",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-23060AB-40-013.png",
+   "sha": "4cd7a651410a5db448c42a29d06e4d7be820d9ff"
+  },
+  {
+   "case": "14-23060",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-23060AB-40-020.png",
+   "sha": "7998eb374d97c6a1da27ae56c090ef71cfc0d85b"
+  },
+  {
+   "case": "14-23222",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-23222AB-40-013.png",
+   "sha": "aa21ecaca776d741cf249735fd497ae9e6a28669"
+  },
+  {
+   "case": "14-23222",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-23222AB-40-012.png",
+   "sha": "4fff965511c80625620d17f203a5f8a19be8e97e"
+  },
+  {
+   "case": "14-23222",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-23222AB-40-008.png",
+   "sha": "2996613927bd09b34b9e15de3f93092eed1a6248"
+  },
+  {
+   "case": "14-23222",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-23222AB-40-009.png",
+   "sha": "95045b83a851aa47c1ae6cb5cba9dc58b1fdcdbc"
+  },
+  {
+   "case": "14-25197",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-25197-40-036.png",
+   "sha": "ed8f0340431875c6e66e0e8bf13df34869bf2db1"
+  },
+  {
+   "case": "14-25197",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-25197-40-025.png",
+   "sha": "d55895e9e664612ba84e666b43970b0a4b298bde"
+  },
+  {
+   "case": "14-25197",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-25197-40-029.png",
+   "sha": "62c6f31175ce9a8c16966cdf91e66ca093620e65"
+  },
+  {
+   "case": "14-25197",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-25197-40-024.png",
+   "sha": "092bf1d38bcafa42e8e163eeb87773200ac9ff4c"
+  },
+  {
+   "case": "14-2523",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2523-40-015.png",
+   "sha": "7b21b7785a9c7dd7bb06f27e6891b432868856dd"
+  },
+  {
+   "case": "14-2523",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2523-40-010.png",
+   "sha": "08231f5874b71e4cd153194aa9fb0ffa32dc9942"
+  },
+  {
+   "case": "14-2523",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2523-40-013.png",
+   "sha": "70b2e877aa82ef6ccf5c6276f7aad06d9d9338e9"
+  },
+  {
+   "case": "14-2523",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2523-40-014.png",
+   "sha": "1064fc1c92e8da51c98f047513125c9e72853662"
+  },
+  {
+   "case": "14-2773",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2773-40-008.png",
+   "sha": "f33eed6e99e3ca2c782523ac2cacee1c1fab5eb1"
+  },
+  {
+   "case": "14-2773",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2773-40-001.png",
+   "sha": "6bdad4ad731e95b77b796fc2aeb498b0bfb8b7d8"
+  },
+  {
+   "case": "14-2773",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2773-40-003.png",
+   "sha": "dbc26e5ca83c7be125d151e0bb71c8b24bd755ce"
+  },
+  {
+   "case": "14-2773",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2773-40-023.png",
+   "sha": "f52c7a6b7e80f021bdb28b16e754f09f66ff101d"
+  },
+  {
+   "case": "14-29315",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-29315EF-40-011.png",
+   "sha": "0ab44a6df623526d7ce5e1de4e2397c6616e8246"
+  },
+  {
+   "case": "14-29315",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-29315EF-40-001.png",
+   "sha": "91b4d510428e9faa5014408b161a447d6ff0cc35"
+  },
+  {
+   "case": "14-29315",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-29315EF-40-004.png",
+   "sha": "4b661d2226880cb573d90b9b2d8c8f3f564e1f2a"
+  },
+  {
+   "case": "14-29315",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_PT-14-29315EF-40-002.png",
+   "sha": "6c35e8a24bc5856306080300837aba423c53b0fd"
+  },
+  {
+   "case": "14-2980",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2980-40-002.png",
+   "sha": "7bc734fdcbe44f894d34d9b33b51a3ef96da61df"
+  },
+  {
+   "case": "14-2980",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2980-40-011.png",
+   "sha": "a8d82199915a3440850a3d5982b8ad06292f65aa"
+  },
+  {
+   "case": "14-2980",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2980-40-003.png",
+   "sha": "e4ef05100cfefa58b0dba67819f31fd9b2496dde"
+  },
+  {
+   "case": "14-2980",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2980-40-017.png",
+   "sha": "66516764c6a042a198439d10fd33dc7a7e4783e0"
+  },
+  {
+   "case": "14-2985",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2985-40-008.png",
+   "sha": "9bbe907f92ee7d0cc40d86e82a53664b0451c964"
+  },
+  {
+   "case": "14-2985",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2985-40-009.png",
+   "sha": "c16026061d580c5f29b5a67e51e53c8e6bdd243b"
+  },
+  {
+   "case": "14-2985",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2985-40-016.png",
+   "sha": "7cf780eed61f912bb7e3ba86054ebab59ccbdaaa"
+  },
+  {
+   "case": "14-2985",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-2985-40-007.png",
+   "sha": "df90fcf8bbe38d3af0b7d140f31a36d1f92772f7"
+  },
+  {
+   "case": "14-29960",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_A-14-29960CD-40-009.png",
+   "sha": "98241839fed0706e76cc14d77c441b7dd8be209a"
+  },
+  {
+   "case": "14-29960",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-29960AB-40-016.png",
+   "sha": "bc72eaf06311cd9b8854b528572ddcc89bbe0faa"
+  },
+  {
+   "case": "14-29960",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-29960AB-40-001.png",
+   "sha": "d880685e510bd608477e45c2935d4a0782b18099"
+  },
+  {
+   "case": "14-29960",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-29960AB-40-012.png",
+   "sha": "91c2acaaecf670977669da2ad728ef4b5d4e48c4"
+  },
+  {
+   "case": "14-3411",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-3411F-40-007.png",
+   "sha": "4190c0f6cceeb0e878014246ecb3b90110643ecb"
+  },
+  {
+   "case": "14-3411",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-3411F-40-002.png",
+   "sha": "143fe5c7372cbc983c526f48e322fd8b679075a8"
+  },
+  {
+   "case": "14-3411",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-3411F-40-015.png",
+   "sha": "bdfc2417514a376cf53c4f48382ab4c21bdfd7b8"
+  },
+  {
+   "case": "14-3411",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_TA-14-3411F-40-011.png",
+   "sha": "ec1d86af7618a6cd2905b51f1e7fc275f8d4c62f"
+  },
+  {
+   "case": "14-3909",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-3909-40-014.png",
+   "sha": "e528bf16e32a82f3a7f23e9d767ed4c9703c2514"
+  },
+  {
+   "case": "14-3909",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-3909-40-012.png",
+   "sha": "fb3b5370603310419edcdfd58b00c519709b746d"
+  },
+  {
+   "case": "14-3909",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-3909-40-015.png",
+   "sha": "293f09ea7edb5f16e71350f52d4434f45c0f5301"
+  },
+  {
+   "case": "14-3909",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-3909-40-024.png",
+   "sha": "416313eed6ec81d8abb8ec08153e13ca1e6fee92"
+  },
+  {
+   "case": "14-4364",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-4364-40-001.png",
+   "sha": "17f86536663b74d337aae3f6ed39e9fc5d8d3281"
+  },
+  {
+   "case": "14-4372",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-4372-40-021.png",
+   "sha": "d70606bf32acd31bc96b402ab8409229254761e2"
+  },
+  {
+   "case": "14-4372",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-4372-40-004.png",
+   "sha": "af26c6cf3a483ca904ee7a891cdb6dde52959682"
+  },
+  {
+   "case": "14-4372",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-4372-40-002.png",
+   "sha": "b7a10d294357e4d52dd469cc0e04522cf4ab16a2"
+  },
+  {
+   "case": "14-4372",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-4372-40-013.png",
+   "sha": "2844fc2dce8915188baec20103362ad2e98162d2"
+  },
+  {
+   "case": "14-5287",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5287-40-011.png",
+   "sha": "aa0a6c640dabd49b08343febecb8b7def778aee0"
+  },
+  {
+   "case": "14-5287",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5287-40-004.png",
+   "sha": "26a3109e569e77b5dab284b1c2cea2c9fff6033d"
+  },
+  {
+   "case": "14-5287",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5287-40-008.png",
+   "sha": "e25079023494d39cb47060c539d2412f73c0f228"
+  },
+  {
+   "case": "14-5287",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5287-40-007.png",
+   "sha": "f51f975880faf80791d711383c8535502b1e96d3"
+  },
+  {
+   "case": "14-5694",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5694-40-007.png",
+   "sha": "a156755929bf0780718295f38300d0049b6854ac"
+  },
+  {
+   "case": "14-5694",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5694-40-018.png",
+   "sha": "f8c0619a4cf9c49c90850a011211f3a8f41bc2b3"
+  },
+  {
+   "case": "14-5694",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5694-40-015.png",
+   "sha": "73e481c91743849bb0fc0161924f129a738f73fb"
+  },
+  {
+   "case": "14-5694",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5694-40-005.png",
+   "sha": "c4f20797fd2c22417409a65e584ecf071deb3c9a"
+  },
+  {
+   "case": "14-5695",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5695-40-014.png",
+   "sha": "6df153b62b00e25e0280d3ae3e0d04a7d7005342"
+  },
+  {
+   "case": "14-5695",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5695-40-006.png",
+   "sha": "1666c1f0f28edde2d2d5b38b8383876bbd7c3d23"
+  },
+  {
+   "case": "14-5695",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5695-40-009.png",
+   "sha": "6c741861d9dfa336af5266e6ccb2d31acdba31d6"
+  },
+  {
+   "case": "14-5695",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-5695-40-015.png",
+   "sha": "49d39f6738e7a28dafdaebd6234606553bc29e2d"
+  },
+  {
+   "case": "14-6241",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-6241-40-030.png",
+   "sha": "fe0ca77fd947afd4bf3cb6b8e676cb58c8fb50ad"
+  },
+  {
+   "case": "14-6241",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-6241-40-010.png",
+   "sha": "f4aede4a0a5dd7e5ed610767773c7bf69ced9f9d"
+  },
+  {
+   "case": "14-6241",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-6241-40-053.png",
+   "sha": "5c590c73e34acbe6aa2e8b40807fcaf70b4989ad"
+  },
+  {
+   "case": "14-6241",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-6241-40-014.png",
+   "sha": "fc452971956701a47f11f9070d819dc2f28d5add"
+  },
+  {
+   "case": "14-8168",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-8168-40-001.png",
+   "sha": "354148e1a5540af6b027cbfa903ec74bf341e45e"
+  },
+  {
+   "case": "14-8168",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-8168-40-009.png",
+   "sha": "fedbebdc4c4b141d8dfd2277a76ba5d712c79ce4"
+  },
+  {
+   "case": "14-8168",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-8168-40-010.png",
+   "sha": "88c20780d300e06f249150473a23a394c73f3e38"
+  },
+  {
+   "case": "14-8168",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-8168-40-008.png",
+   "sha": "4f152be3d36da728760ad7730f048cd929b78153"
+  },
+  {
+   "case": "14-9133",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-9133-40-025.png",
+   "sha": "d4076c4f03feb3b56e7995a2e68d6d161403ab03"
+  },
+  {
+   "case": "14-9133",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-9133-40-008.png",
+   "sha": "aeffe9fcfee089145d445f7e314c4ed5af3ab193"
+  },
+  {
+   "case": "14-9133",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-9133-40-006.png",
+   "sha": "7f13326b66cd663af468ddaea48c549353745e8b"
+  },
+  {
+   "case": "14-9133",
+   "label": 0,
+   "path": "dataset/benign/SOB_B_F-14-9133-40-014.png",
+   "sha": "ee8ced06f4446c1ea622aceb8c376ec7a4efd5ba"
+  },
+  {
+   "case": "14-9146",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-9146-40-016.png",
+   "sha": "c92bbdcdb9bafcb4fb6b6f19a14b3c015cf68881"
+  },
+  {
+   "case": "14-9146",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-9146-40-007.png",
+   "sha": "3c48965f537275fc2f22ea09919c5e163cdab401"
+  },
+  {
+   "case": "14-9146",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-9146-40-013.png",
+   "sha": "c1acacbd8264c5fc4cd8900ff0340e90a2cd4809"
+  },
+  {
+   "case": "14-9146",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-14-9146-40-002.png",
+   "sha": "79f6b2f67f10bb44dcd16b4b8774e5d9ff4d22c6"
+  },
+  {
+   "case": "14-9461",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-9461-40-006.png",
+   "sha": "3ecdec9a13afa86a7c754a3e0229341d3d79c304"
+  },
+  {
+   "case": "14-9461",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-9461-40-013.png",
+   "sha": "3dafa9831b5e31dfbeaa7b5016a18d7d5280204f"
+  },
+  {
+   "case": "14-9461",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-9461-40-001.png",
+   "sha": "9174bd82b5427b5d3aeca94bf70a57b4a7ce6206"
+  },
+  {
+   "case": "14-9461",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_DC-14-9461-40-009.png",
+   "sha": "f64a8e0c8ac3127b445479a42a51863485fa3d70"
+  },
+  {
+   "case": "15-190",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-15-190EF-40-015.png",
+   "sha": "e6768a8232e713f7a230a12258974d58cef20cde"
+  },
+  {
+   "case": "15-190",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-15-190EF-40-010.png",
+   "sha": "f10995dbee15aa206b6c982fe7d9274449876f4b"
+  },
+  {
+   "case": "15-190",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-15-190EF-40-014.png",
+   "sha": "79c51f875372439c84ed0702e95d01d111d8d714"
+  },
+  {
+   "case": "15-190",
+   "label": 1,
+   "path": "dataset/malignant/SOB_M_PC-15-190EF-40-016.png",
+   "sha": "5272611297e1b2dbe2f65598691a7957639d6d02"
+  }
+ ]
+}
